@@ -1,0 +1,13 @@
+prize,budget,delta,spe_opening_bid,oneill_formula_bid,spe_player2_enters,spe_outcome,spe_player1_payoff,spe_player2_payoff,naive_high_bid,naive_total_bids,naive_outcome,mixed_p_stop,mixed_expected_high_bid,mixed_expected_total_bids,mixed_prob_high_bid_exceeds_prize,mixed_prob_total_bids_exceed_prize,mixed_indifference_residual
+1,0.25,0.05,0.25,0.25,False,deter,0.75,0,0.25,0.45,full_escalation,0.05,0.2262190625,0.402438125,0,0,0
+1,0.5,0.05,0.5,0.5,False,deter,0.5,0,0.5,0.95,full_escalation,0.05,0.4012630608,0.7525261215,0,0,0
+1,0.75,0.05,0.75,0.75,False,deter,0.25,0,0.75,1.45,full_escalation,0.05,0.5367087698,1.02341754,0,0.5987369392,0
+1,1,0.05,0.05,0.05,False,deter,0.95,-0,1,1.95,full_escalation,0.05,0.6415140776,1.233028155,0,0.5987369392,0
+1,1.25,0.05,0.3,0.3,False,deter,0.7,-0,1.25,2.45,full_escalation,0.05,0.7226104269,1.395220854,0.3584859224,0.5987369392,0
+1,1.5,0.05,0.55,0.55,False,deter,0.45,-0,1.5,2.95,full_escalation,0.05,0.7853612361,1.520722472,0.3584859224,0.5987369392,0
+1,1.75,0.05,0.8,0.8,False,deter,0.2,-0,1.75,3.45,full_escalation,0.05,0.833916616,1.617833232,0.3584859224,0.5987369392,0
+1,2,0.05,0.1,0.1,False,deter,0.9,-0,2,3.95,full_escalation,0.05,0.8714878434,1.692975687,0.3584859224,0.5987369392,0
+1,2.25,0.05,0.35,0.35,False,deter,0.65,-0,2.25,4.45,full_escalation,0.05,0.900559743,1.751119486,0.3584859224,0.5987369392,0
+1,2.5,0.05,0.6,0.6,False,deter,0.4,-0,2.5,4.95,full_escalation,0.05,0.9230550247,1.796110049,0.3584859224,0.5987369392,0
+1,2.75,0.05,0.85,0.85,False,deter,0.15,-0,2.75,5.45,full_escalation,0.05,0.9404614449,1.83092289,0.3584859224,0.5987369392,0
+1,3,0.05,0.15,0.15,False,deter,0.85,-0,3,5.95,full_escalation,0.05,0.953930201,1.857860402,0.3584859224,0.5987369392,0

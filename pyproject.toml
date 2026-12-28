@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-forbearance-dollar-auction"
+version = "1.0.0"
+description = "Shubik dollar auction and escalation of commitment applied to bank zombie lending, evergreening, and IFRS 9 calendar provisioning."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Matin Akbarli" }]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+forbearance-auction = "forbearance_auction.run_analysis:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
